@@ -4,7 +4,7 @@ if(APPLE)
   set(CMAKE_OSX_DEPLOYMENT_TARGET "10.15" CACHE STRING "Minimum OS X deployment version")
 endif()
 
-project(cpeditor LANGUAGES CXX VERSION 7.2.0)
+project(cpeditor LANGUAGES CXX VERSION 7.3.0)
 
 set(CMAKE_INCLUDE_CURRENT_DIR ON)
 
@@ -248,6 +248,8 @@ add_executable(cpeditor
 
     src/Util/FileUtil.cpp
     src/Util/FileUtil.hpp
+    src/Util/ProcessUtil.cpp
+    src/Util/ProcessUtil.hpp
     src/Util/Singleton.hpp
     src/Util/Util.cpp
     src/Util/Util.hpp

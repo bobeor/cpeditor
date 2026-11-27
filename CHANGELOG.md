@@ -1,5 +1,15 @@
 ## UNRELEASED
 
+### Fixed
+
+-   Fix Ctrl+Insert and Shift+Insert toggling overwrite mode instead of copying and pasting. (#1560)
+-   Fix insufficient spacing between checkboxes and their labels in the native macOS theme. (#871 and #1552)
+-   Fix font selection on macOS by using Qt's font dialog instead of the native font panel. (#1553)
+-   Fix the editor becoming unscrollable after formatting a folded code block. (#1551)
+-   Fix the Linux `.deb` package failing to start because of missing ICU/XCB runtime libraries, and build it with GCC 12 so it also works on Ubuntu 22.04 and Debian 12. (#1549)
+
+## v7.2
+
 ### Added
 
 -   Add CSES "Submit to CSES" button on autodetected cses.fi problems. (#1522)
@@ -13,8 +23,16 @@
 
 -   Migrate from Qt5 to Qt6 and KF5 to KF6 Syntax Highlighting. (#1449)
 -   Switch macOS release builds to ARM (Apple Silicon). (#1449)
+-   Windows releases are now x64-only; the x86 builds are no longer provided. (#1449)
 -   Snap package now uses `core26` base (Ubuntu 26.04), providing Qt 6.8+. (#1489)
+-   The AppImage is no longer built for Qt6; Linux users can use the `.deb` package. (#1449)
 -   Improved snippet search with token-based prefix matching.
+-   `--no-restore-session` now keeps the saved session intact for the next launch instead of allowing hot exit to overwrite it. (#1542 and #1543)
+
+### Fixed
+
+-   Fix a startup crash when restoring an untitled tab created from a C++ template. (#1513)
+-   Flatpak builds now run external programs on the host via `flatpak-spawn`. (#1495 and #1541)
 
 ## v7.1
 
